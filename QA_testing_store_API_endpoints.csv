@@ -1,0 +1,6 @@
+Endpoint,HTTP Method,Description,Authorization - Yes/ No
+https://petstore.swagger.io/v2/store/inventory,GET,Показать список питомцев с их статусами,No
+https://petstore.swagger.io/v2/store/order,POST,Оформить заказ на питомца,No
+https://petstore.swagger.io/v2/store/order/{{orderId}},GET,Найти заказ по идентификатору,No
+https://petstore.swagger.io/v2/store/order/{{orderId}},DELETE,Удалить заказа по идентификатору,No
+https://petstore.swagger.io/v2/pet/{{petId}},DELETE,Удалить питомца,Yes (API_KEY in headers with description: special-key)
